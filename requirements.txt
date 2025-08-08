@@ -1,0 +1,15 @@
+openai
+psycopg2-binary
+SQLAlchemy
+python-dotenv
+requests
+beautifulsoup4
+trafilatura
+langdetect
+pandas
+selenium
+openpyxl
+undetected_chromedriver
+feedparser
+lxml-html-clean
+django
